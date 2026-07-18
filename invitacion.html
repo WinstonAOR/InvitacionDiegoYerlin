@@ -366,10 +366,10 @@
                                 </svg>
                             </div>
                             <h3 class="font-serif-elegant text-xl text-weddingDark mb-2">Ubicación</h3>
-                            <p class="text-sm text-weddingDark/80 font-sans mb-4">Plaza Los Ángeles, Cartago, Costa Rica</p>
+                            <p class="text-sm text-weddingDark/80 font-sans mb-4">Salón Chandelier, Cartago, Costa Rica</p>
                         </div>
                         <div class="border-t border-weddingChampagne pt-4">
-                            <a href="https://maps.app.goo.gl/RMbGp3XKYP7nsEGf9" target="_blank" class="inline-block bg-weddingOlive hover:bg-weddingOliveLight text-white px-5 py-2 rounded-full text-xs font-sans uppercase tracking-widest transition-all shadow-sm">
+                            <a href="https://maps.app.goo.gl/UFwSycfSves1gNoP6" target="_blank" class="inline-block bg-weddingOlive hover:bg-weddingOliveLight text-white px-5 py-2 rounded-full text-xs font-sans uppercase tracking-widest transition-all shadow-sm">
                                 Abrir en Google Maps
                             </a>
                         </div>
@@ -413,7 +413,7 @@
 
             <!-- Panel informativo de color seleccionado -->
             <div id="color-tip" class="bg-weddingChampagne/50 px-6 py-3 rounded-lg inline-block text-xs text-weddingOlive tracking-wider font-sans font-medium transition-all duration-300">
-                ¡Presiona los círculos de color para ver sugerencias!
+                ¡Presiona los círculos de color para ver sus significados!
             </div>
         </section>
 
@@ -478,7 +478,8 @@
                 <div class="text-center mb-10">
                     <span class="text-weddingTerracotta tracking-[0.25em] text-xs uppercase font-sans font-bold block mb-2">RSVP</span>
                     <h2 class="font-serif-elegant text-3xl md:text-5xl text-weddingOlive">Confirmar Asistencia</h2>
-                    <p class="text-weddingDark/60 text-xs font-sans mt-3 tracking-wider">Favor confirmar antes del 1 de Diciembre de 2026</p>
+                    <p class="text-weddingDark/60 text-xs font-sans mt-3 tracking-wider">Favor confirmar antes del 20 de Noviembre de 2026</p>
+					<p class="text-weddingTerracotta text-xs font-sans mt-3 tracking-wider">Si tienes una bebida favorita que te gustaría<br>disfrutar durante la fiesta, puedes traerla sin problema.<br>¡Celebremos juntos!</p>
                 </div>
 
                 <div class="bg-white p-6 md:p-10 rounded-3xl shadow-xl border border-weddingOlive/5">
@@ -504,10 +505,6 @@
                             <p class="text-[10px] text-weddingDark/40 mt-1">Indica 0 si asistes solo.</p>
                         </div>
 
-                        <div>
-                            <label for="diet" class="block text-xs font-sans uppercase tracking-widest text-weddingDark/80 mb-2 font-medium">Anotación Especial / Alergias (Opcional)</label>
-                            <input type="text" id="diet" class="w-full bg-weddingChampagne/30 border border-weddingOlive/20 rounded-xl px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-weddingOlive font-sans" placeholder="Vegano, alergias, etc.">
-                        </div>
 
                         <div class="pt-4">
                             <button type="submit" class="w-full bg-weddingTerracotta hover:bg-weddingTerracottaLight text-white py-4 rounded-xl font-sans uppercase tracking-widest text-xs font-bold transition-all shadow-md">
@@ -707,16 +704,12 @@
             const name = document.getElementById('guest-name').value;
             const attendance = document.getElementById('attendance').value;
             const companions = document.getElementById('companions').value;
-            const diet = document.getElementById('diet').value;
 
             // Mensaje codificado para WhatsApp
             let message = `¡Hola Yerlin y Diego! ✨ Queremos confirmar nuestra asistencia a su boda.\n\n`;
             message += `👤 *Nombre:* ${name}\n`;
             message += `✅ *Asistencia:* ${attendance}\n`;
             message += `👥 *Acompañantes:* ${companions}\n`;
-            if (diet) {
-                message += `🍽️ *Anotaciones:* ${diet}\n`;
-            }
             message += `\n¡Estamos muy emocionados de compartir este día tan especial con ustedes! 💕`;
 
             const encodedMessage = encodeURIComponent(message);
